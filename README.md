@@ -6,3 +6,14 @@ Ensure you have Python3
 ```sh
 pip install -r requirements.txt
 ```
+
+## Running
+### Run Server
+```sh
+python3 yserver.py
+```
+
+### Run Client
+```sh
+python3 sample.py
+```
